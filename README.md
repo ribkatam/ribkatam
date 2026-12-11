@@ -16,13 +16,7 @@ communication product: WebRTC audio transport, WebSocket streaming, asynchronous
 with retries and idempotent handling, a MongoDB data layer, and deployment on GCP. I owned it from API
 design through incident response.
 
-**Systems correctness.** I go into large codebases to find out why something is wrong. My thesis work
-turned up a conductance defect in a simulator's CPU execution path that caused divergence from its GPU
-backend, proportional to node in-degree. Finding it meant reading the C++ and CUDA source.
 
-**Measurement that holds up.** I designed the four-term objective my research was evaluated against
-after showing the obvious single-number measures could be satisfied by degenerate behavior. A metric
-that can be gamed is worse than no metric.
 
 ---
 
@@ -30,7 +24,7 @@ that can be gamed is worse than no metric.
 
 | Repository | What it is | Stack |
 |---|---|---|
-| [ca3](https://github.com/ribkatam/ca3) | Reduced-scale CA3 spiking network. DOE-supported M.S. thesis. 91% peak reconstruction accuracy. | C++, CUDA, CARLsim, Optuna |
+| [ca3](https://github.com/ribkatam/ca3) | Reduced-scale CA3 spiking network. M.S. thesis. 91% peak reconstruction accuracy. | C++, CUDA, CARLsim, Optuna |
 | [SER](https://github.com/ribkatam/SER) | Speech emotion recognition with dual attention, benchmarked on IEMOCAP | Python, PyTorch |
 | [LogFilterBank](https://github.com/ribkatam/LogFilterBank) | Logarithmic filterbank enabling pitch shift by frequency-bin remapping | Python, NumPy |
 | [Pintos-operating-system](https://github.com/ribkatam/Pintos-operating-system) | OS internals in C: threading, scheduling, user programs, virtual memory, file systems | C |
