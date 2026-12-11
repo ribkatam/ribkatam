@@ -4,8 +4,7 @@
 
 M.S. Electrical Engineering, George Washington University. B.S. Computer Science, KAIST.
 Washington, D.C. area.
-
-[Portfolio](https://ribka-portfolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ribka-tiruneh) &nbsp;·&nbsp; ribkatiruneh59@gmail.com
+·&nbsp; ribkatiruneh59@gmail.com
 
 ---
 
